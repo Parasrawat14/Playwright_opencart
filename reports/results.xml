@@ -1,0 +1,72 @@
+<testsuites id="" name="" tests="34" failures="0" skipped="0" errors="0" time="197.230661">
+<testsuite name="api\fakestore-api.spec.ts" timestamp="2026-12-15T12:09:01.960Z" hostname="chromium" tests="34" failures="0" skipped="0" time="193.532" errors="0">
+<testcase name="FakeStore API Tests › Authentication › POST - Login with a valid user @master @api @sanity" classname="api\fakestore-api.spec.ts" time="6.101">
+</testcase>
+<testcase name="FakeStore API Tests › Authentication › POST - Login with invalid credentials @master @api @regression" classname="api\fakestore-api.spec.ts" time="5.538">
+</testcase>
+<testcase name="FakeStore API Tests › Products › GET - All products @master @api @sanity" classname="api\fakestore-api.spec.ts" time="5.948">
+</testcase>
+<testcase name="FakeStore API Tests › Products › GET - Product by ID @master @api @sanity" classname="api\fakestore-api.spec.ts" time="5.425">
+</testcase>
+<testcase name="FakeStore API Tests › Products › GET - Products with limit @master @api" classname="api\fakestore-api.spec.ts" time="5.444">
+</testcase>
+<testcase name="FakeStore API Tests › Products › GET - Products sorted ascending @master @api" classname="api\fakestore-api.spec.ts" time="5.699">
+</testcase>
+<testcase name="FakeStore API Tests › Products › GET - Products sorted descending @master @api" classname="api\fakestore-api.spec.ts" time="5.848">
+</testcase>
+<testcase name="FakeStore API Tests › Products › GET - All product categories @master @api" classname="api\fakestore-api.spec.ts" time="5.404">
+</testcase>
+<testcase name="FakeStore API Tests › Products › GET - Products by category @master @api" classname="api\fakestore-api.spec.ts" time="5.401">
+</testcase>
+<testcase name="FakeStore API Tests › Products › POST - Create product @master @api @regression" classname="api\fakestore-api.spec.ts" time="5.745">
+</testcase>
+<testcase name="FakeStore API Tests › Products › PUT - Update product @master @api @regression" classname="api\fakestore-api.spec.ts" time="5.389">
+</testcase>
+<testcase name="FakeStore API Tests › Products › DELETE - Product by ID @master @api @regression" classname="api\fakestore-api.spec.ts" time="5.376">
+</testcase>
+<testcase name="FakeStore API Tests › Products › GET - Product response schema @master @api" classname="api\fakestore-api.spec.ts" time="5.373">
+</testcase>
+<testcase name="FakeStore API Tests › Products › WORKFLOW - Product create, update, and delete @master @api @regression" classname="api\fakestore-api.spec.ts" time="6.084">
+</testcase>
+<testcase name="FakeStore API Tests › Users › GET - All users @master @api @sanity" classname="api\fakestore-api.spec.ts" time="5.483">
+</testcase>
+<testcase name="FakeStore API Tests › Users › GET - User by ID @master @api @sanity" classname="api\fakestore-api.spec.ts" time="5.557">
+</testcase>
+<testcase name="FakeStore API Tests › Users › GET - Users with limit @master @api" classname="api\fakestore-api.spec.ts" time="5.518">
+</testcase>
+<testcase name="FakeStore API Tests › Users › GET - Users sorted ascending and descending @master @api" classname="api\fakestore-api.spec.ts" time="5.916">
+</testcase>
+<testcase name="FakeStore API Tests › Users › POST - Create user @master @api @regression" classname="api\fakestore-api.spec.ts" time="6.022">
+</testcase>
+<testcase name="FakeStore API Tests › Users › PUT - Update user @master @api @regression" classname="api\fakestore-api.spec.ts" time="5.428">
+</testcase>
+<testcase name="FakeStore API Tests › Users › DELETE - User by ID @master @api @regression" classname="api\fakestore-api.spec.ts" time="6.619">
+</testcase>
+<testcase name="FakeStore API Tests › Users › GET - User response schema @master @api" classname="api\fakestore-api.spec.ts" time="5.464">
+</testcase>
+<testcase name="FakeStore API Tests › Users › WORKFLOW - User create, update, and delete @master @api @regression" classname="api\fakestore-api.spec.ts" time="6.432">
+</testcase>
+<testcase name="FakeStore API Tests › Carts › GET - All carts @master @api @sanity" classname="api\fakestore-api.spec.ts" time="5.524">
+</testcase>
+<testcase name="FakeStore API Tests › Carts › GET - Cart by ID @master @api @sanity" classname="api\fakestore-api.spec.ts" time="5.519">
+</testcase>
+<testcase name="FakeStore API Tests › Carts › GET - Carts by date range @master @api" classname="api\fakestore-api.spec.ts" time="5.514">
+</testcase>
+<testcase name="FakeStore API Tests › Carts › GET - Carts by user @master @api" classname="api\fakestore-api.spec.ts" time="5.502">
+</testcase>
+<testcase name="FakeStore API Tests › Carts › GET - Carts with limit @master @api" classname="api\fakestore-api.spec.ts" time="5.473">
+</testcase>
+<testcase name="FakeStore API Tests › Carts › GET - Carts sorted ascending and descending @master @api" classname="api\fakestore-api.spec.ts" time="6.127">
+</testcase>
+<testcase name="FakeStore API Tests › Carts › POST - Create cart @master @api @regression" classname="api\fakestore-api.spec.ts" time="5.986">
+</testcase>
+<testcase name="FakeStore API Tests › Carts › PUT - Update cart @master @api @regression" classname="api\fakestore-api.spec.ts" time="5.386">
+</testcase>
+<testcase name="FakeStore API Tests › Carts › DELETE - Cart by ID @master @api @regression" classname="api\fakestore-api.spec.ts" time="5.56">
+</testcase>
+<testcase name="FakeStore API Tests › Carts › GET - Cart response schema @master @api" classname="api\fakestore-api.spec.ts" time="5.515">
+</testcase>
+<testcase name="FakeStore API Tests › Carts › WORKFLOW - Cart create, update, and delete @master @api @regression" classname="api\fakestore-api.spec.ts" time="6.212">
+</testcase>
+</testsuite>
+</testsuites>

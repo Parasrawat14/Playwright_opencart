@@ -1,0 +1,72 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: web\opencart.spec.ts >> OpenCart web flows >> valid login @master
+- Location: tests\web\opencart.spec.ts:52:3
+
+# Error details
+
+```
+Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost/opencart/upload/
+Call log:
+  - navigating to "http://localhost/opencart/upload/", waiting until "load"
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e6]:
+    - heading "This site can’t be reached" [level=1] [ref=e7]
+    - paragraph [ref=e8]:
+      - strong [ref=e9]: localhost
+      - text: refused to connect.
+    - generic [ref=e10]:
+      - paragraph [ref=e11]: "Try:"
+      - list [ref=e12]:
+        - listitem [ref=e13]: Checking the connection
+        - listitem [ref=e14]:
+          - link "Checking the proxy and the firewall" [ref=e15] [cursor=pointer]:
+            - /url: "#buttons"
+    - generic [ref=e16]: ERR_CONNECTION_REFUSED
+  - generic [ref=e17]:
+    - button "Reload" [ref=e19] [cursor=pointer]
+    - button "Details" [ref=e20] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  1  | import { Page } from "@playwright/test";
+  2  | 
+  3  | export class HomePage {
+  4  |   constructor(private page: Page) {}
+  5  | 
+  6  |   async open(baseUrl: string): Promise<void> {
+> 7  |     await this.page.goto(baseUrl);
+     |                     ^ Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost/opencart/upload/
+  8  |   }
+  9  | 
+  10 |   async openRegister(): Promise<void> {
+  11 |     await this.page.getByRole("link", { name: "My Account" }).first().click();
+  12 |     await this.page.getByRole("link", { name: "Register" }).click();
+  13 |   }
+  14 | 
+  15 |   async openLogin(): Promise<void> {
+  16 |     await this.page.getByRole("link", { name: "My Account" }).first().click();
+  17 |     await this.page.getByRole("link", { name: "Login" }).click();
+  18 |   }
+  19 | 
+  20 |   async openLogout(): Promise<void> {
+  21 |     await this.page.getByRole("link", { name: "My Account" }).first().click();
+  22 |     await this.page.getByRole("link", { name: "Logout" }).click();
+  23 |   }
+  24 | }
+  25 | 
+```

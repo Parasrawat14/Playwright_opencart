@@ -1,0 +1,20 @@
+export const API_ROUTES = {
+  authLogin: "/auth/login",
+  products: "/products",
+  productById: (id: number | string) => `/products/${id}`,
+  productsWithLimit: (limit: number | string) => `/products?limit=${encodeURIComponent(String(limit))}`,
+  productsSorted: (order: "asc" | "desc") => `/products?sort=${order}`,
+  productCategories: "/products/categories",
+  productsByCategory: (category: string) => `/products/category/${encodeURIComponent(category)}`,
+  carts: "/carts",
+  cartById: (id: number | string) => `/carts/${id}`,
+  cartsWithLimit: (limit: number | string) => `/carts?limit=${encodeURIComponent(String(limit))}`,
+  cartsSorted: (order: "asc" | "desc") => `/carts?sort=${order}`,
+  cartsByDateRange: (startDate: string, endDate: string) =>
+    `/carts?startdate=${encodeURIComponent(startDate)}&enddate=${encodeURIComponent(endDate)}`,
+  cartsByUser: (userId: number | string) => `/carts/user/${userId}`,
+  users: "/users",
+  userById: (id: number | string) => `/users/${id}`,
+  usersWithLimit: (limit: number | string) => `/users?limit=${encodeURIComponent(String(limit))}`,
+  usersSorted: (order: "asc" | "desc") => `/users?sort=${order}`,
+} as const;
