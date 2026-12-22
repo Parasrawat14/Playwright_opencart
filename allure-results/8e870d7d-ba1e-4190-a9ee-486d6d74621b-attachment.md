@@ -6,8 +6,8 @@
 
 # Test info
 
-- Name: web\opencart.spec.ts >> OpenCart web flows >> logout @master
-- Location: tests\web\opencart.spec.ts:69:3
+- Name: web\opencart.spec.ts >> OpenCart web flows >> add product to cart @master
+- Location: tests\web\opencart.spec.ts:92:3
 
 # Error details
 
@@ -21,23 +21,23 @@ Call log:
 # Page snapshot
 
 ```yaml
-- generic [ref=e3]:
-  - generic [ref=e6]:
-    - heading "This site can’t be reached" [level=1] [ref=e7]
-    - paragraph [ref=e8]:
-      - strong [ref=e9]: localhost
+- generic [ref=f1e3]:
+  - generic [ref=f1e6]:
+    - heading "This site can’t be reached" [level=1] [ref=f1e7]
+    - paragraph [ref=f1e8]:
+      - strong [ref=f1e9]: localhost
       - text: refused to connect.
-    - generic [ref=e10]:
-      - paragraph [ref=e11]: "Try:"
-      - list [ref=e12]:
-        - listitem [ref=e13]: Checking the connection
-        - listitem [ref=e14]:
-          - link "Checking the proxy and the firewall" [ref=e15] [cursor=pointer]:
+    - generic [ref=f1e10]:
+      - paragraph [ref=f1e11]: "Try:"
+      - list [ref=f1e12]:
+        - listitem [ref=f1e13]: Checking the connection
+        - listitem [ref=f1e14]:
+          - link "Checking the proxy and the firewall" [ref=f1e15] [cursor=pointer]:
             - /url: "#buttons"
-    - generic [ref=e16]: ERR_CONNECTION_REFUSED
-  - generic [ref=e17]:
-    - button "Reload" [ref=e19] [cursor=pointer]
-    - button "Details" [ref=e20] [cursor=pointer]
+    - generic [ref=f1e16]: ERR_CONNECTION_REFUSED
+  - generic [ref=f1e17]:
+    - button "Reload" [ref=f1e19] [cursor=pointer]
+    - button "Details" [ref=f1e20] [cursor=pointer]
 ```
 
 # Test source
